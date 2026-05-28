@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Braided USB-C cable">
+  <rect width="640" height="360" rx="28" fill="#fff7e6"/>
+  <path d="M138 168c72-78 172 92 250 20s18-126 96-98c38 14 42 62 10 86" fill="none" stroke="#18202b" stroke-width="20" stroke-linecap="round"/>
+  <rect x="110" y="152" width="70" height="54" rx="12" fill="#0f766e"/>
+  <rect x="462" y="154" width="78" height="48" rx="12" fill="#f59e0b"/>
+  <path d="M188 170l24 18M228 202l24 18M318 210l24 18M388 180l24 18" stroke="#9ee2d8" stroke-width="10" stroke-linecap="round"/>
+</svg>

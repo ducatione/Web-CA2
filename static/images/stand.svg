@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Aluminium laptop stand">
+  <rect width="640" height="360" rx="28" fill="#eef7f4"/>
+  <path d="M170 242h300l-48-118H220z" fill="#dce3ea" stroke="#18202b" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M225 250l-32 54M415 250l32 54" stroke="#18202b" stroke-width="16" stroke-linecap="round"/>
+  <rect x="242" y="94" width="156" height="36" rx="18" fill="#0f766e"/>
+  <circle cx="320" cy="184" r="17" fill="#f59e0b"/>
+</svg>

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Checkout | Circuit Cart{% endblock %}
+
+{% block content %}
+<section class="section compact">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">Checkout</p>
+            <h1>Confirm your order</h1>
+        </div>
+        <a class="button ghost" href="{{ url_for('basket') }}">Back to basket</a>
+    </div>
+
+    <div class="checkout-layout">
+        <form id="checkout-form" class="checkout-form">
+            <label>
+                <span>Full name</span>
+                <input name="customer_name" type="text" autocomplete="name" required>
+            </label>
+            <label>
+                <span>Email</span>
+                <input name="email" type="email" autocomplete="email" required>
+            </label>
+            <label>
+                <span>Delivery address</span>
+                <textarea name="address" rows="5" required></textarea>
+            </label>
+            <button class="button primary full" type="submit">Place demo order</button>
+        </form>
+
+        <aside class="summary-panel" aria-label="Checkout summary">
+            <h2>Items</h2>
+            <div id="checkout-items" class="checkout-items"></div>
+            <dl>
+                <div class="summary-total">
+                    <dt>Total</dt>
+                    <dd id="checkout-total">EUR 0.00</dd>
+                </div>
+            </dl>
+        </aside>
+    </div>
+</section>
+{% endblock %}

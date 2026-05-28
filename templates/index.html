@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}Products | Circuit Cart{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-copy">
+        <p class="eyebrow">Full-stack demo store</p>
+        <h1>Circuit Cart</h1>
+        <p>
+            Browse responsive product cards, add digital accessories to a database-backed basket,
+            and watch market-rate price changes update through the Express API.
+        </p>
+        <div class="hero-actions">
+            <a class="button primary" href="#catalogue">Shop accessories</a>
+        </div>
+    </div>
+    <div class="hero-media" aria-label="Digital desk accessories preview">
+        <img src="{{ url_for('static', filename='images/keyboard.svg') }}" alt="Mechanical keyboard">
+        <img src="{{ url_for('static', filename='images/headphones.svg') }}" alt="Wireless headphones">
+        <img src="{{ url_for('static', filename='images/charger.svg') }}" alt="USB-C charger">
+    </div>
+</section>
+
+<section id="catalogue" class="section">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">Live catalogue</p>
+            <h2>Products from SQLite</h2>
+        </div>
+        <p>Search and category filters call the Express API, so the page content is dynamic.</p>
+    </div>
+
+    <form class="filters" id="product-filters" role="search">
+        <label>
+            <span>Search</span>
+            <input id="search-input" type="search" placeholder="Keyboard, charger, hub...">
+        </label>
+        <label>
+            <span>Category</span>
+            <select id="category-select">
+                <option value="All">All categories</option>
+            </select>
+        </label>
+    </form>
+
+    <div id="product-grid" class="product-grid" aria-live="polite"></div>
+</section>
+{% endblock %}

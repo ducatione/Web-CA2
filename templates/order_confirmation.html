@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Order Confirmed | Circuit Cart{% endblock %}
+
+{% block content %}
+<section class="section compact confirmation">
+    <p class="eyebrow">Order saved</p>
+    <h1>Thank you, {{ order.customer_name }}.</h1>
+    <p>Your demo order #{{ order.id }} has been stored in SQLite.</p>
+
+    <div class="summary-panel confirmation-panel">
+        <h2>Order details</h2>
+        {% for item in items %}
+            <div class="confirmation-item">
+                <span>{{ item.product_name }} x {{ item.quantity }}</span>
+                <strong>EUR {{ "%.2f"|format(item.unit_price * item.quantity) }}</strong>
+            </div>
+        {% endfor %}
+        <div class="confirmation-total">
+            <span>Total</span>
+            <strong>EUR {{ "%.2f"|format(order.total) }}</strong>
+        </div>
+    </div>
+
+    <a class="button primary" href="{{ url_for('index') }}">Return to products</a>
+</section>
+{% endblock %}

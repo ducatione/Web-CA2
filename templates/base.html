@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Circuit Cart{% endblock %}</title>
+    <link rel="icon" href="{{ url_for('static', filename='images/favicon.svg') }}" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body data-page="{{ page }}">
+    <header class="site-header">
+        <a class="brand" href="{{ url_for('index') }}" aria-label="Circuit Cart home">
+            <span class="brand-mark">CC</span>
+            <span>
+                <strong>Circuit Cart</strong>
+                <small>Digital Accessories</small>
+            </span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="{{ url_for('index') }}" class="{{ 'active' if page == 'home' else '' }}">Products</a>
+            <a href="{{ url_for('basket') }}" class="{{ 'active' if page == 'basket' else '' }}">Basket <span id="nav-count" class="nav-count">0</span></a>
+            <a href="{{ url_for('admin') }}" class="{{ 'active' if page == 'admin' else '' }}">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Circuit Cart. All rights reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

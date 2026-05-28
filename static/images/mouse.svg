@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Wireless mouse">
+  <rect width="640" height="360" rx="28" fill="#f2f7fb"/>
+  <path d="M320 70c86 0 136 62 136 148 0 74-54 122-136 122s-136-48-136-122c0-86 50-148 136-148z" fill="#18202b"/>
+  <path d="M320 88v84" stroke="#9ee2d8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="302" y="112" width="36" height="58" rx="18" fill="#f59e0b"/>
+  <path d="M215 216h210" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+</svg>

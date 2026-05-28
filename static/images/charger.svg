@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="USB-C charger">
+  <rect width="640" height="360" rx="28" fill="#fff7e6"/>
+  <rect x="210" y="92" width="220" height="190" rx="28" fill="#ffffff" stroke="#18202b" stroke-width="14"/>
+  <rect x="255" y="132" width="130" height="34" rx="17" fill="#0f766e"/>
+  <rect x="268" y="202" width="104" height="22" rx="11" fill="#f59e0b"/>
+  <path d="M430 134h66M430 190h66" stroke="#18202b" stroke-width="14" stroke-linecap="round"/>
+</svg>

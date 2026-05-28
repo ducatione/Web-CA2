@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Basket | Circuit Cart{% endblock %}
+
+{% block content %}
+<section class="section compact">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">Shopping basket</p>
+            <h1>Your selected accessories</h1>
+        </div>
+        <a class="button ghost" href="{{ url_for('index') }}">Continue shopping</a>
+    </div>
+
+    <div class="basket-layout">
+        <div id="basket-items" class="basket-items" aria-live="polite"></div>
+        <aside class="summary-panel" aria-label="Basket summary">
+            <h2>Order summary</h2>
+            <dl>
+                <div>
+                    <dt>Subtotal</dt>
+                    <dd id="summary-subtotal">EUR 0.00</dd>
+                </div>
+                <div>
+                    <dt>Delivery</dt>
+                    <dd id="summary-delivery">EUR 0.00</dd>
+                </div>
+                <div class="summary-total">
+                    <dt>Total</dt>
+                    <dd id="summary-total">EUR 0.00</dd>
+                </div>
+            </dl>
+            <a id="checkout-link" class="button primary full" href="{{ url_for('checkout') }}">Proceed to checkout</a>
+        </aside>
+    </div>
+</section>
+{% endblock %}

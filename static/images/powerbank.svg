@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Magnetic power bank">
+  <rect width="640" height="360" rx="28" fill="#f2f7fb"/>
+  <rect x="220" y="72" width="200" height="236" rx="32" fill="#18202b"/>
+  <circle cx="320" cy="170" r="58" fill="none" stroke="#9ee2d8" stroke-width="14"/>
+  <rect x="286" y="250" width="68" height="20" rx="10" fill="#f59e0b"/>
+  <circle cx="288" cy="112" r="8" fill="#ffffff"/>
+  <circle cx="320" cy="112" r="8" fill="#ffffff"/>
+  <circle cx="352" cy="112" r="8" fill="#ffffff"/>
+</svg>

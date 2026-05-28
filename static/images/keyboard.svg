@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Mechanical keyboard">
+  <rect width="640" height="360" rx="28" fill="#e7f4f1"/>
+  <rect x="70" y="112" width="500" height="150" rx="22" fill="#18202b"/>
+  <rect x="96" y="138" width="54" height="36" rx="6" fill="#ffffff"/>
+  <rect x="162" y="138" width="54" height="36" rx="6" fill="#9ee2d8"/>
+  <rect x="228" y="138" width="54" height="36" rx="6" fill="#ffffff"/>
+  <rect x="294" y="138" width="54" height="36" rx="6" fill="#facc6b"/>
+  <rect x="360" y="138" width="54" height="36" rx="6" fill="#ffffff"/>
+  <rect x="426" y="138" width="54" height="36" rx="6" fill="#9ee2d8"/>
+  <rect x="492" y="138" width="54" height="36" rx="6" fill="#ffffff"/>
+  <rect x="96" y="188" width="54" height="36" rx="6" fill="#9ee2d8"/>
+  <rect x="162" y="188" width="54" height="36" rx="6" fill="#ffffff"/>
+  <rect x="228" y="188" width="186" height="36" rx="6" fill="#ffffff"/>
+  <rect x="426" y="188" width="54" height="36" rx="6" fill="#facc6b"/>
+  <rect x="492" y="188" width="54" height="36" rx="6" fill="#ffffff"/>
+</svg>
